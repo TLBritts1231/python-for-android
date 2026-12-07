@@ -31,6 +31,7 @@ def is_kivy_less_than_3(recipe=None, arch=None):
 class KivyRecipe(PyProjectRecipe):
     version = '2.3.1'
     url = 'https://github.com/kivy/kivy/archive/{version}.zip'
+    #url = "https://github.com/TLBritts1231/kivy-fork/kivy/archive/{version}.zip'    
     name = 'kivy'
 
     depends = [('sdl2', 'sdl3'), 'pyjnius', 'android', 'libthorvg']
